@@ -1,0 +1,36 @@
+Ghulam Mustafa Info Chatbot
+father_info = {
+"full name": "Ghulam Mustafa",
+"age": "Around 48 years old",
+"location": "Basti Malook",
+"occupation": "Part-time shopkeeper and labourer",
+"shop timing": "3:00 PM to 9:00 PM. Morning 5 PM to 9 PM, closed 9 AM to 2 PM",
+"labour timing": "After Fajr prayer to 1:00 PM",
+"experience": "20-21 years as shopkeeper, labour since age 14",
+"duties": "Loyalty to customer and discipline at work",
+"achievements": "Started his own shop, bought property, gained experience",
+"skills": "Customer satisfaction and good behaviour",
+"advice": "Behave well with customers, attract customers even if profit lowers for sometime. Patience is key",
+"challenges": "Loan payment, late job payment",
+"future goal": "Expand shop business, open own market in local city"
+}
+
+def chatbot():
+print("Assalam o Alaikum! Main Ghulam Mustafa Sahab ka chatbot hun 👋")
+print("Unke baare mein kuch poocho. Type 'exit' to quit.\n")
+
+while True:
+    q = input("Aap: ").lower()
+    if q == 'exit':
+        print("Allah Hafiz! Walid ki izzat karte raho 💚")
+        break
+    found = False
+    for key in father_info:
+        if key in q:
+            print(f"Chatbot: {father_info[key]}\n")
+            found = True
+            break
+    if not found:
+        print("Chatbot: Maaf kijiye, iska jawab mere paas nahi hai. 'age', 'shop timing', 'advice' pooch sakte hain\n")
+
+chatbot()
